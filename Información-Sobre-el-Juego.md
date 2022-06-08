@@ -87,6 +87,14 @@ En esta función hemos creado tres tipos de dados, cada uno de ellos se utilizar
 
 ![](https://github.com/aigora/twQ103_2122-infinity_its/blob/master/imagenes/imagen15.png)
 
+# Tutorial del Juego
+Este vídeo se trata de un tutorial en el cual se puede ver a dos personas jugando. Esperamos que os ayude a resolver las posibles dudas que os puedan surgir sobre el juego. 
+
+
+https://user-images.githubusercontent.com/100791927/172600344-23fc642f-68a7-4c64-9140-f1a2803a41dd.mp4
+
+
+
 # Conclusión  
 Con este trabajo hemos ampliado nuestro conocimiento en programación en lenguaje C, además de que hemos podido aplicar todos los conocimientos que hemos adquirido en esta asignatura. Nos lo hemos pasado muy bien realizando el trabajo, aunque a veces ha sido frustrante, pero ha merecido la pena por la satisfacción de poder haber obtenido un juego funcional y entretenido con el cual poder disfrutar. 
 
