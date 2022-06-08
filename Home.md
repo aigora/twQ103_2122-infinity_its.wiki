@@ -40,7 +40,7 @@ Dentro del juego se pueden realizar distintas funciones.
 # Como Jugar 
 Nada más entrar te salta un mensaje que te indica lo que deseas hacer, ver las reglas del juego o iniciar el juego. Si el jugador elige la opción de ver las reglas del juego, vuelve a realizarle la misma pregunta. Por el contrario, si decide iniciar el juego, le realizará otra pregunta. Ahora el usuario deberá elegir entre el número de jugadores, uno o dos.
 Si elige la opción de un jugador directamente tendrá que lanzar el dado y si cae en una casilla donde se encuentra la oca, recibirá una pregunta. Si acierta la pregunta, se queda dónde está, pero si falla la pregunta retrocederá dos casillas. Así hasta que el jugador llegue al final del tablero. Si el usuario elige la opción de dos jugadores, primero deberán lanzar cada uno el dado y el que saque mayor número será el primero en empezar a jugar. A partir de aquí el procedimiento es exactamente el mismo hasta que uno de los dos jugadores gane la partida.
-# Pragramación 
+# Programación 
 Nuestro programa está formado por funciones, dentro de las cuales se encuentran fichero y estructuras entre otros. Primero describiremos los ficheros y las estructuras y por último explicaremos el funcionamiento de las distintas funciones. 
 En nuestro proyecto se han definido dos estructuras principales (datos tipo struct):
 
